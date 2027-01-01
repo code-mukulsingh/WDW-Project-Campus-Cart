@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page setup and responsive viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cart | Student Essentials Store</title>
+  <!-- Link to the external CSS stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Store Logo and Name -->
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">CC</span>
+        <span class="brand-name">Campus Cart</span>
+      </a>
+
+      <!-- Main Navigation Links -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="cart.html" class="nav-link cart-link">
+          Cart <span class="cart-badge">4</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+
+    <!-- Welcome Hero Banner -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="hero-tag">Student-Friendly Store</p>
+        <h1>Welcome to Campus Cart</h1>
+        <p class="hero-text">
+          Simple, affordable, and reliable everyday essentials for lectures,
+          study sessions, and life on campus.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">Shop Essentials</a>
+          <a href="cart.html" class="btn btn-outline">View Sample Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product List Section -->
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Everyday Student Essentials</h2>
+          <p>
+            Browse our popular items below. Note: Because this project uses only
+            HTML and CSS, each "Add to Cart" button opens the static sample cart page.
+          </p>
+        </div>
+
+        <!-- Responsive Product Grid (3 columns desktop, 2 tablet, 1 phone) -->
+        <div class="product-grid">
+
+          <!-- Product 1: Notebook -->
+          <article class="product-card">
+            <div class="product-image">
+              <img src="images/notebook.svg" alt="Blue spiral notebook with white label">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Stationery</span>
+              <h3>Classic Spiral Notebook</h3>
+              <p class="product-desc">200 ruled pages with a sturdy cover for daily class notes.</p>
+              <div class="product-footer">
+                <span class="product-price">₹120</span>
+                <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: Gel Pen Set -->
+          <article class="product-card">
+            <div class="product-image">
+              <img src="images/pens.svg" alt="Set of colorful gel pens">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Stationery</span>
+              <h3>Smooth Gel Pen Set</h3>
+              <p class="product-desc">Pack of 5 quick-dry gel pens for neat writing and exams.</p>
+              <div class="product-footer">
+                <span class="product-price">₹90</span>
+                <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3: Water Bottle -->
+          <article class="product-card">
+            <div class="product-image">
+              <img src="images/water-bottle.svg" alt="Teal insulated stainless steel water bottle">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Daily Gear</span>
+              <h3>Insulated Water Bottle</h3>
+              <p class="product-desc">750 ml reusable steel bottle that keeps water cool all day.</p>
+              <div class="product-footer">
+                <span class="product-price">₹450</span>
+                <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4: Backpack -->
+          <article class="product-card">
+            <div class="product-image">
+              <img src="images/backpack.svg" alt="Navy blue everyday campus backpack">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Bags</span>
+              <h3>Everyday Campus Backpack</h3>
+              <p class="product-desc">Lightweight bag with laptop sleeve and roomy front pocket.</p>
+              <div class="product-footer">
+                <span class="product-price">₹1,200</span>
+                <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5: Highlighters -->
+          <article class="product-card">
+            <div class="product-image">
+              <img src="images/highlighters.svg" alt="Four pastel highlighter markers">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Stationery</span>
+              <h3>Pastel Highlighter Pack</h3>
+              <p class="product-desc">Set of 4 soft colors that will not bleed through thin paper.</p>
+              <div class="product-footer">
+                <span class="product-price">₹150</span>
+                <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6: Pencil Pouch -->
+          <article class="product-card">
+            <div class="product-image">
+              <img src="images/pencil-case.svg" alt="Green canvas zipper pencil pouch">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Organizers</span>
+              <h3>Canvas Pencil Pouch</h3>
+              <p class="product-desc">Zippered pouch big enough for pens, erasers, and a ruler.</p>
+              <div class="product-footer">
+                <span class="product-price">₹180</span>
+                <a href="cart.html" class="btn btn-primary">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Highlights Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-box">
+            <h3>Student-Friendly Prices</h3>
+            <p>Budget-conscious essentials selected for everyday college life.</p>
+          </div>
+          <div class="feature-box">
+            <h3>All Basics in One Place</h3>
+            <p>From notebooks and pens to bottles and bags, grab what you need fast.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Free Campus Pickup</h3>
+            <p>Collect sample orders right from the campus pickup desk at zero fee.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Campus Cart</strong> &mdash; Everyday student essentials made simple.</p>
+      <p class="footer-note">First-semester HTML &amp; CSS static demo project (no JavaScript or database).</p>
+    </div>
+  </footer>
+
+</body>
+</html>

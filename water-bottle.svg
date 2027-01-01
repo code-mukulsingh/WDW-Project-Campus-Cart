@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-label="Insulated Water Bottle">
+  <rect width="320" height="220" fill="#eaf5f4"/>
+  <!-- Soft floor shadow -->
+  <ellipse cx="160" cy="186" rx="48" ry="10" fill="#cbe3e0"/>
+  <!-- Carry loop -->
+  <path d="M142 36 C142 20, 178 20, 178 36" fill="none" stroke="#1e3a5f" stroke-width="7" stroke-linecap="round"/>
+  <!-- Bottle cap -->
+  <rect x="138" y="34" width="44" height="22" rx="6" fill="#1e3a5f"/>
+  <rect x="138" y="50" width="44" height="6" fill="#c8d3df"/>
+  <!-- Bottle neck -->
+  <rect x="142" y="56" width="36" height="14" fill="#2a7f7b"/>
+  <!-- Bottle body -->
+  <rect x="122" y="68" width="76" height="114" rx="22" fill="#2a7f7b"/>
+  <!-- Bottom stainless ring -->
+  <path d="M122 158 L198 158 L198 162 C198 174 188 182 176 182 L144 182 C132 182 122 174 122 162 Z" fill="#1f615e"/>
+  <!-- Side highlight -->
+  <rect x="134" y="80" width="12" height="72" rx="6" fill="#52a49f" opacity="0.55"/>
+  <!-- Minimal wave logo -->
+  <path d="M148 118 Q154 110 160 118 T172 118" fill="none" stroke="#faf8f5" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M148 130 Q154 122 160 130 T172 130" fill="none" stroke="#faf8f5" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+</svg>

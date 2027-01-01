@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-label="Everyday Campus Backpack">
+  <rect width="320" height="220" fill="#f7f1e6"/>
+  <!-- Soft floor shadow -->
+  <ellipse cx="160" cy="188" rx="72" ry="10" fill="#e5d9c4"/>
+  <!-- Top carry handle -->
+  <path d="M138 42 C138 22, 182 22, 182 42" fill="none" stroke="#1e3a5f" stroke-width="9" stroke-linecap="round"/>
+  <!-- Side pockets -->
+  <rect x="86" y="114" width="22" height="58" rx="8" fill="#18304d"/>
+  <rect x="212" y="114" width="22" height="58" rx="8" fill="#18304d"/>
+  <!-- Main backpack body -->
+  <path d="M98 92 C98 54, 124 38, 160 38 C196 38, 222 54, 222 92 L224 166 C224 176, 215 184, 205 184 L115 184 C105 184, 96 176, 96 166 Z" fill="#1e3a5f"/>
+  <!-- Top flap accent -->
+  <path d="M98 92 C98 54, 124 38, 160 38 C196 38, 222 54, 222 92 Z" fill="#294c7a"/>
+  <!-- Top zipper line -->
+  <path d="M116 74 Q160 66 204 74" fill="none" stroke="#e09a3e" stroke-width="3" stroke-dasharray="5,4"/>
+  <!-- Small leather patch -->
+  <rect x="148" y="88" width="24" height="14" rx="3" fill="#d86144"/>
+  <!-- Front pocket -->
+  <rect x="116" y="116" width="88" height="58" rx="12" fill="#294c7a"/>
+  <!-- Front pocket zipper -->
+  <line x1="126" y1="132" x2="194" y2="132" stroke="#e09a3e" stroke-width="3" stroke-linecap="round"/>
+  <!-- Zipper pull -->
+  <rect x="176" y="132" width="6" height="12" rx="2" fill="#d86144"/>
+</svg>
